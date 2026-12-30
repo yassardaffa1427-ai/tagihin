@@ -1,7 +1,6 @@
-# Tagih QRIS
+Tagihin — QRIS Invoice & Payment
 
-Web app pribadi untuk menagih teman lewat kode QRIS — 3 layar: detail
-invoice, kode QRIS + slide untuk konfirmasi, dan invoice sukses.
+Tagihin is a lightweight personal invoicing web application designed to simplify payment requests through QRIS. It provides a seamless three-step experience, from creating an invoice and displaying a QRIS payment code to manually confirming transactions and viewing completed payment summaries. Built with simplicity and intuitive user experience in mind.
 
 ## Menjalankan
 
